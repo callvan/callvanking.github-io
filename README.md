@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>통영콜밴 - 8인승 스타리아라운지 전문 콜밴 서비스</title>
-    <meta name="description" content="통영 8인승 스타리아라운지 콜밴 서비스. 골프투어, 해외여행, 출장 전문. 정식허가업체 영업용자동차로 안전하고 편리한 이동을 제공합니다.">
-    <meta name="keywords" content="통영콜밴, 스타리아라운지, 8인승, 골프투어, 해외여행, 출장, 콜밴">
+    <title>통영콜밴 - 7인승 스타리아라운지 전문 콜밴 서비스</title>
+    <meta name="description" content="통영 7인승 스타리아라운지 콜밴 서비스. 골프투어, 해외여행, 출장 전문. 정식허가업체 영업용자동차로 안전하고 편리한 이동을 제공합니다.">
+    <meta name="keywords" content="통영콜밴, 스타리아라운지, 7인승, 골프투어, 해외여행, 출장, 콜밴">
     
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚐</text></svg>">
@@ -57,7 +57,7 @@
             <div class="grid md:grid-cols-2 gap-12 items-center">
                 <div>
                     <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6 leading-tight">
-                        프리미엄 <span class="text-blue-600">8인승</span><br>
+                        프리미엄 <span class="text-blue-600">7인승</span><br>
                         스타리아라운지 콜밴
                     </h2>
                     <p class="text-xl text-gray-600 mb-8 leading-relaxed">
@@ -83,7 +83,7 @@
                         <div class="grid grid-cols-2 gap-4 text-sm">
                             <div class="bg-blue-50 p-3 rounded-lg">
                                 <i class="fas fa-users text-blue-600 mb-2"></i>
-                                <p class="font-semibold">최대 8인승</p>
+                                <p class="font-semibold">최대 7인승</p>
                             </div>
                             <div class="bg-green-50 p-3 rounded-lg">
                                 <i class="fas fa-suitcase text-green-600 mb-2"></i>
@@ -233,7 +233,7 @@
                     <div class="grid md:grid-cols-2 gap-4 text-sm">
                         <p><i class="fas fa-clock mr-2"></i>24시간 운행 가능</p>
                         <p><i class="fas fa-map-marker-alt mr-2"></i>통영 및 경남 전 지역</p>
-                        <p><i class="fas fa-users mr-2"></i>최대 8인승 동시 이용</p>
+                        <p><i class="fas fa-users mr-2"></i>최대 7인승 동시 이용</p>
                         <p><i class="fas fa-shield-alt mr-2"></i>정식허가 영업용자동차</p>
                     </div>
                 </div>
@@ -250,7 +250,7 @@
                         <i class="fas fa-van-shuttle text-2xl text-blue-400"></i>
                         <h3 class="text-xl font-bold">통영콜밴</h3>
                     </div>
-                    <p class="text-gray-400">프리미엄 8인승 스타리아라운지 콜밴 서비스</p>
+                    <p class="text-gray-400">프리미엄 7인승 스타리아라운지 콜밴 서비스</p>
                 </div>
                 
                 <div>
